@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+  <section class="hero-section text-center">
+    <div class="container-fluid header-top">
+      <div class="row align-items-center">
+        <div
+          class="col-12 col-lg-4 header-contact d-flex align-items-center justify-content-center justify-content-lg-start">
+          <div
+            class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start align-items-center gap-3 gap-sm-4">
+            <a class="header-info text-decoration-none" href="tel:1234567890">
+              <i class="bi bi-telephone"></i>
+              <span>123-456-7890</span>
+            </a>
+            <a class="header-info text-decoration-none" href="mailto:info@yoursite.com">
+              <i class="bi bi-envelope"></i>
+              <span>info@yoursite.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-4 header-brand d-flex align-items-center justify-content-center">
+          <a href="#" class="d-inline-block">
+            <img src="https://petermason.themerex.net/wp-content/uploads/2016/12/retina-logo-1.png"
+              class="img-fluid logo-img" alt="Peter Mason logo">
+          </a>
+        </div>
+
+        <div
+          class="col-12 col-lg-4 header-actions d-flex align-items-center justify-content-center justify-content-lg-end">
+          <div
+            class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-end align-items-center gap-3">
+            <a href="#" class="header-cart text-decoration-none">
+              <i class="bi bi-cart3"></i>
+              <span>0 items - $0.00</span>
+            </a>
+            <a href="#" class="hero-btn text-decoration-none text-center">MAKE AN APPOINTMENT</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-wrap">
+      <nav class="navbar navbar-dark" aria-label="Main navigation">
+        <div class="container nav-container d-flex flex-column">
+          <button class="navbar-toggler mobile-menu-button rounded-0" type="button" data-bs-toggle="collapse"
+            data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="collapse navbar-collapse justify-content-center" id="mainNavigation">
+            <ul class="navbar-nav align-items-center flex-column flex-lg-row gap-0 gap-lg-4 py-2 py-lg-0">
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">HOME</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">FEATURES</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">ABOUT</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">SUITS</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">NEWS</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">CONTACTS</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <div class="text-center c-wrapper">
+      <div id="textCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner text-center">
+          <div class="carousel-item active">
+            <div class="d-flex flex-column justify-content-center align-items-center text-white">
+              <h2 class="text-white hero-h pb-4">STYLES <span class="d-block d-sm-inline fst-italic">And</span> TRENDS
+              </h2>
+              <a href="#" class="btn hero-btn2 rounded-0 text-white mt-2">VIEW OUR BLOGS</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="d-flex flex-column justify-content-center align-items-center text-white">
+              <h2 class="text-white hero-h pb-4">CUSTOM <span class="d-block d-sm-inline fst-italic">Made</span> SUITS
+              </h2>
+              <a href="#" class="btn hero-btn2 rounded-0 text-white mt-2">DISCOVER MORE</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="d-flex flex-column justify-content-center align-items-center text-white">
+              <h2 class="text-white hero-h pb-4">EMBRACE <span class="d-block d-sm-inline fst-italic">Your</span> STYLE
+              </h2>
+              <a href="#" class="btn hero-btn2 rounded-0 text-white mt-2">BOOK YOUR APPOINTMENT</a>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev d-flex justify-content-start" type="button" data-bs-target="#textCarousel"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next d-flex justify-content-end" type="button" data-bs-target="#textCarousel"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="quality-section py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-5 mb-md-0 d-flex justify-content-center">
+          <div class="position-relative image-box">
+            <div class="bg-layer position-absolute top-0 end-0 w-75 h-75"></div>
+            <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/2-layers.jpg"
+              class="img-fluid position-relative z-2">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <h1 class="mb-3 text-black">DISCOVER TRUE<br>QUALITY</h1>
+          <div class="sub-title mb-4">
+            <h6>HANDCRAFTED SUIT</h6>
+          </div>
+          <div>
+            <p class="pe-5 Q-para">
+              We provide you with great suits that befit you and your lifestyle.
+              Our suits are made from the highest quality fabrics and guaranteed
+              to give you functionality, durability and comfort.
+              Our skilled master tailors handle all of our cutting and sewing,
+              ensuring precision in all production processes.
+            </p>
+          </div>
+          <a href="#" class="btn theme-btn mt-3 rounded-0">LEARN ABOUT US</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services-section text-center">
+    <div class="section-title mb-5">
+      <span class="text-black">OUR SERVICES</span>
+    </div>
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+
+        <div class="col-12 col-sm-6 col-lg-3 d-flex">
+          <div class="service-box d-flex flex-column align-items-center text-center w-100 h-100">
+            <div class="clip-circle">
+              <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/service-1-1170x658.jpg">
+            </div>
+            <h3 class="text-black">CUSTOM<br>ACCESSORIES</h3>
+            <p>We have a wide range of bow ties which fit everyday fashion as well as special occasions</p>
+            <a href="#" class="btn theme-btn-outline rounded-0 mt-auto">DISCOVER</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 d-flex">
+          <div class="service-box d-flex flex-column align-items-center text-center w-100 h-100">
+            <div class="clip-circle">
+              <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/service-4-1170x658.jpg">
+            </div>
+            <h3 class="text-black">CUSTOM<br>TAILORING</h3>
+            <p>You can choose all details you want, from buttons to pockets and lapels, we can do everything.</p>
+            <a href="#" class="btn theme-btn-outline rounded-0 mt-auto">DISCOVER</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 d-flex">
+          <div class="service-box d-flex flex-column align-items-center text-center w-100 h-100">
+            <div class="clip-circle">
+              <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/service-2-1170x658.jpg">
+            </div>
+            <h3 class="text-black">SUIT RESIZING</h3>
+            <p>Each our suit is made to your exact measurements and fit your specific body type</p>
+            <a href="#" class="btn theme-btn-outline rounded-0 mt-auto">DISCOVER</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 d-flex">
+          <div class="service-box d-flex flex-column align-items-center text-center w-100 h-100">
+            <div class="clip-circle">
+              <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/service-3-1170x658.jpg">
+            </div>
+            <h3 class="text-black">WEDDING<br>SERVICES</h3>
+            <p>You and your groomsmen deserve the sharpest suits. Let us help you create suits for your day.</p>
+            <a href="#" class="btn theme-btn-outline rounded-0 mt-auto">DISCOVER</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="Design-bg d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8 col-md-10">
+          <h2 class="text-white design-h">YOUR DESIGN, WE DELIVER</h2>
+          <p class="design-p">Providing you with maximum level of comfort & confidence in every suit!
+          </p>
+        </div>
+        <div class="col-lg-4 col-md-6 text-lg-end mt-4 mt-lg-0">
+          <a href="#" class="btn theme-btn text-white rounded-0">BOOK YOUR APPOINTMENT</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="media-section py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4 mb-md-0 d-flex justify-content-center">
+          <div class="position-relative video-box">
+            <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/background-15.jpg" class="img-fluid">
+            <div
+              class="play-btn position-absolute top-50 start-50 translate-middle d-flex align-items-center justify-content-center">
+              <span><i class="text-white bi bi-play-fill"></i></span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <h1 class="mb-3 text-black">PETER IN THE<br>MEDIA</h1>
+          <div class="sub-title mb-4">PRESS & ARTICLES</div>
+          <p class="text-muted">
+            We invite you to follow us on our social media channels for the latest news and event updates!
+            Be kept up to date with the freshest ideas of Peter Mason and his talented team, no matter
+            where you are in the world.
+          </p>
+          <a href="#" class="btn theme-btn rounded-0 mt-3">WATCH OUR VIDEOS</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="team-section text-center">
+    <div class="container">
+      <div class="section-title mb-5">
+        <span class=" text-black">OUR TAILORS</span>
+      </div>
+      <div class="row">
+        <div class="col-md-4 mb-5">
+          <div class="team-box">
+            <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/team-1-400x400.jpg" class="img-fluid">
+            <p class="role">MASTER TAILOR</p>
+            <h3 class="text-black">PETER MASON</h3>
+            <div class="social-icons">
+              <span class="d-inline-block"><i class="bi bi-facebook"></i></span>
+              <span class="d-inline-block"><i class="bi bi-twitter-x"></i></span>
+              <span class="d-inline-block"><i class="bi bi-instagram"></i></span>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-md-4 mb-5">
+          <div class="team-box">
+            <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/team-2-400x400.jpg" class="img-fluid">
+            <p class="role">TAILOR</p>
+            <h3 class="text-black">POLLY WIRE</h3>
+            <div class="social-icons">
+              <span class="d-inline-block"><i class="bi bi-facebook"></i></span>
+              <span class="d-inline-block"><i class="bi bi-twitter-x"></i></span>
+              <span class="d-inline-block"><i class="bi bi-instagram"></i></span>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-md-4 mb-5">
+          <div class="team-box">
+            <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/team-3-400x400.jpg" class="img-fluid">
+            <p class="role">TAILOR</p>
+            <h3 class="text-black">REBECCA OGLE</h3>
+            <div class="social-icons">
+              <span class="d-inline-block"><i class="bi bi-facebook"></i></span>
+              <span class="d-inline-block"><i class="bi bi-twitter-x"></i></span>
+              <span class="d-inline-block"><i class="bi bi-instagram"></i></span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div id="carouselExampleCaptions" class="carousel slide">
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/background-3.jpg?id=267"
+            class="d-block w-100" height="400px" alt="...">
+          <div class="carousel-caption">
+
+            <h1 class="py-4">TESTIMONIALS</h1>
+
+            <div class="quote py-4"><i class="bi bi-quote"></i></div>
+
+            <p class="text-white pb-4 pt-3">
+              Trying my suit on for the first time was a really special moment.
+              How it felt to wear and how it made me feel was amazing. Thank you
+              so much for my wedding suit. Very enjoyable experience.
+            </p>
+
+            <h6 class="T-head pb-5">PETER HOBDEN</h6>
+
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/background-3.jpg?id=267"
+            class="d-block w-100" height="400px" alt="...">
+          <div class="carousel-caption">
+
+            <h1 class="py-4">TESTIMONIALS</h1>
+
+            <div class="quote py-4"><i class="bi bi-quote"></i></div>
+
+            <p class="text-white pb-4 pt-3">
+              This is by far the best suit I ’ve owned, and I’ve owned custom made suits before. The suit from Peter
+              Mason fit like a glove. So did the shirt I ordered. I recommend booking an appointment to get measured
+              properly and to choose your own fabric. You are the best!
+            </p>
+
+            <h6 class="T-head">FRANKIE MORALES</h6>
+
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/background-3.jpg?id=267"
+            class="d-block w-100" height="400px" alt="...">
+          <div class="carousel-caption">
+
+            <h1 class="py-4">TESTIMONIALS</h1>
+
+            <div class="quote py-4"><i class="bi bi-quote"></i></div>
+
+            <p class="text-white pb-4 pt-3">
+              Hi, I just wanted to let you know that I received the suit this week and I love it. It’s been beautifully
+              made and every detail is perfect. Please pass on my appreciation to the tailor and the team that made it.
+              Thank you guys, you are the best. I will recommend you.
+            </p>
+
+            <h6 class="T-head">RICHARD ROMERO</h6>
+
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="shop-section py-5 text-center">
+    <div class="container">
+      <h1 class="display-5 text-black mb-2">READY TO WEAR</h1>
+      <div class="small-title mb-5 text-black">ONLINE STORE</div>
+      <div class="row g-4">
+        <div class="col-md-3 col-sm-6">
+          <div class="product-box">
+            <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/product-1.jpg" class="img-fluid mb-3">
+            <p class="product-name text-black">Slim Fit 2pc Black Mini Checkered Suit</p>
+            <p class="price text-black">$400.00 - $459.00</p>
+            <a href="#" class="btn theme-btn-outline rounded-0">BUY NOW</a>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="product-box">
+            <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/product-2.jpg" class="img-fluid mb-3">
+            <p class="product-name text-black">Modern Fit 2pc Ultra Black Suit</p>
+            <p class="price text-black">$300.00 - $329.00</p>
+            <div>
+              <a href="#" class="btn theme-btn-outline rounded-0">BUY NOW</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="product-box">
+            <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/product-3.jpg" class="img-fluid mb-3">
+            <p class="product-name text-black">Slim Fit 3pc Solid Blue Suit</p>
+            <p class="price text-black">$600.00 - $609.00</p>
+            <div>
+              <a href="#" class="btn theme-btn-outline rounded-0">BUY NOW</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="product-box">
+            <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/product-4.jpg" class="img-fluid mb-3">
+            <p class="product-name text-black">Traditional Fit 2pc Brown Suit</p>
+            <p class="price text-black">$500.00 - $530.00</p>
+            <div>
+              <a href="#" class="btn theme-btn-outline rounded-0">BUY NOW</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="bg-2 d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7 text-white">
+          <h1 class="trend-title">THE LATEST STYLES &<br>TRENDS</h1>
+          <p class="trend-subtitle">From shirts to formal wear we customize everything imaginable!</p>
+        </div>
+        <div class="col-lg-5 text-lg-end mt-4 mt-lg-0">
+          <a href="#" class="btn theme-btn text-white text-decoration-none rounded-0">VIEW OUR CUSTOM COLLECTIONS</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section py-5">
+    <div class="container">
+      <div class="row align-items-center mb-5">
+        <div class="col-md-4 mb-4 ">
+          <img src="https://petermason.themerex.net/wp-content/uploads/2016/11/background-17.jpg" alt=""
+            class="img-fluid">
+        </div>
+
+        <div class="col-md-4 mb-4 map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d24180.86813808678!2d-73.985592!3d40.748639!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259aff2c10fcb%3A0xe592ece2bd3ac215!2s28%20St!5e0!3m2!1sen!2sus!4v1788290579646!5m2!1sen!2sus"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+
+        <div class="col-md-4">
+          <h1 class="mb-4 text-black">CONTACT INFO</h1>
+          <p class="l-para">
+            Have a question? Our team always ready to help. Feel free and come to us anytime, we are glad to see you at
+            our studio.
+          </p>
+          <p class=" l-para"><span class="icon"><i class="bi bi-geo-alt"></i></span> 2277 Lorem Ave., San Diego, CA
+            22553</p>
+          <p class=" l-para"><span class="icon"><i class="bi bi-clock"></i></span> Monday - Friday: 10 am - 10pm</p>
+          <p class="ms-4 l-para">Sunday: 11 am - 9pm</p>
+          <p class=" text-black"><span class="icon"><i class="bi bi-phone"></i></span> 123 - 456 - 7890</p>
+        </div>
+      </div>
+      <hr>
+      <div class="row text-center py-4">
+
+        <div class="col-md-4">
+          <div class="social-box d-flex justify-content-center align-items-center py-4">
+            <span class="diamond d-flex justify-content-center"><i class="bi bi-facebook"></i></span>
+            <span class="px-4">Find us on Facebook</span>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="social-box d-flex justify-content-center align-items-center py-4">
+            <span class="diamond d-flex justify-content-center"><i class="bi bi-twitter-x"></i></span>
+            <span class="px-4">Follow Us on X</span>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="social-box d-flex justify-content-center align-items-center py-4">
+            <span class="diamond d-flex justify-content-center"><i class="bi bi-instagram"></i></span>
+            <span class="px-4">Follow Us on Instagram</span>
+          </div>
+        </div>
+      </div>
+      <hr>
+    </div>
+  </section>
+
+  <footer class="text-center foot">
+    <p class="text-white">ThemeREX <span>© 2026 All Rights Reserved.</span> Terms of Use <span>and</span> Privacy Policy
+    </p>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="javascript/script.js"></script>
+</body>
+
+</html>
